@@ -22,8 +22,17 @@
 <li><strong>The fix:</strong> <code>model_name</code> now returns <code>"unknown"</code> unless the body is a JSON object whose <code>model</code> is a non-empty string (+11/−2 lines, one behavior only).</li>
 <li><strong>The proof:</strong> 14 new tests (13 parametrized edge cases plus a check that the result is safe to pass to <code>calculate_cost</code>); 10 of them fail against the original code and pass with the fix. Full suite: 538 passed, 2 skipped; <code>black</code> and <code>flake8</code> clean.</li>
 </ul>
+<h3>✅ Integrated: <a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a> — bug-hunting skill library for Claude</h3>
+<p><strong>Five pull requests</strong> — <a href="https://github.com/elementalsouls/Claude-BugHunter/pull/306">#306</a> (AI/LLM/MCP), <a href="https://github.com/elementalsouls/Claude-BugHunter/pull/307">#307</a> (CORS, NoSQLi, open redirect), <a href="https://github.com/elementalsouls/Claude-BugHunter/pull/309">#309</a> (host header, session, deserialization), <a href="https://github.com/elementalsouls/Claude-BugHunter/pull/310">#310</a> (XSS), <a href="https://github.com/elementalsouls/Claude-BugHunter/pull/311">#311</a> (8 more web classes) · integrated into <code>main</code> by the maintainer on Nov 29, 2026, with a <code>Co-authored-by: fouadbehtaher</code> credit on each commit (<code>5e5bd0f</code>, <code>11cfcfd</code>, <code>4105a65</code>, <code>c343792</code>, <code>daa0664</code>).</p>
+<ul>
+<li><strong>The find:</strong> the library's per-class <code>report_count</code> numbers were asserted, not backed. A count is only useful if a reader can click every report behind it.</li>
+<li><strong>The work:</strong> I went class by class, tied each pattern library to published disclosures, and checked that every link resolves and actually matches its class. <code>hunt-llm-ai</code> was rebuilt with 21 cited AI/LLM/MCP disclosures plus AI-surface vocabulary in the class router. The project went from 433 unverified patterns to <strong>608 cited disclosures across 45 files</strong>.</li>
+<li><strong>The correction:</strong> XSS was claimed at 174; only <strong>29</strong> could be traced to cited reports, so the count was cut to 29 (<a href="https://github.com/elementalsouls/Claude-BugHunter/pull/310">#310</a>). A smaller true number over a bigger unbacked one.</li>
+<li><strong>The process fix:</strong> three classes can never satisfy the citation rule because their reports are not published standalone. I opened <a href="https://github.com/elementalsouls/Claude-BugHunter/issues/312">issue #312</a>, and its proposed "uncited" convention was adopted by the maintainer (implemented by <a href="https://github.com/elementalsouls/Claude-BugHunter/pull/313">#313</a> from another contributor).</li>
+</ul>
 <h3>🔍 More contributions in review</h3>
 <ul>
+<li><a href="https://github.com/elementalsouls/Claude-BugHunter/pull/317">elementalsouls/Claude-BugHunter #317</a> — grounds <code>hunt-k8s</code>, <code>hunt-cicd</code> and <code>hunt-sharepoint</code> with cited disclosures (608 → 633).</li>
 <li><a href="https://github.com/NVIDIA/garak/pull/2534">NVIDIA/garak #2534</a> (10k ⭐ LLM vulnerability scanner) — new <code>lmrc.Misogyny</code> probe and detector.</li>
 <li><a href="https://github.com/promptfoo/promptfoo/pull/12656">promptfoo/promptfoo #12656</a> — legal-vertical red team plugins.</li>
 <li><a href="https://github.com/Skyscanner/cfripper/pull/483">Skyscanner/cfripper #483</a> — new <code>RDSInstancePubliclyAccessibleRule</code> flagging publicly accessible RDS databases (HIGH risk).</li>
@@ -31,6 +40,12 @@
 <li><a href="https://github.com/CERT-Polska/Artemis/pull/3506">CERT-Polska/Artemis #3506</a> — keep <code>www.&lt;domain&gt;</code> in the wildcard subdomain filter instead of a bare "www".</li>
 <li><a href="https://github.com/projectdiscovery/nuclei-templates/pull/18132">projectdiscovery/nuclei-templates #18132</a> — detection template for CVE-2026-136716 (Drupal core exposed-installer access bypass).</li>
 <li><a href="https://github.com/Monesgoda/AgntX-Hunter/pull/3">Monesgoda/AgntX-Hunter #3</a> — fix three fail-open bugs in scope gating, with unit tests.</li>
+</ul>
+<h2>🧪 Measured Security Projects</h2>
+<ul>
+<li><a href="https://github.com/fouadbehtaher/ai-waf/tree/main/benchmarks/payload_benchmark">ai-waf payload benchmark</a> — 1,174 public SecLists attack payloads and 1,400 benign requests. Recall 11.75% → 81.86% (81.0% on a held-out half) with 0 false positives after adding a payload normalizer. Public lists, signature-based rules, synthetic benign set.</li>
+<li><a href="https://github.com/fouadbehtaher/Red_Wolf/tree/main/benchmarks/lab_benchmark">Red_Wolf lab benchmark</a> — 60 random local labs: 100% recall; precision 60% → 75% after fixing false positives on 200 responses that say "unauthorized". Synthetic lab.</li>
+<li><a href="https://github.com/fouadbehtaher/security-labs">security-labs</a> — SSH brute-force log triage on the public Loghub sample, and a static crackme solver (50 of 50 generated variants). Practice labs, no malware samples.</li>
 </ul>
 <h2>✒️ Recent Posts</h2>
 <p><a target="_blank" href="https://d9f0z96nghtsz.cloudfront.net/">Visit my website</a></p>
