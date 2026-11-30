@@ -77,5 +77,5 @@
 <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="25" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" alt="Go" width="25" />
 </p>
-<img src="https://github-readme-stats.vercel.app/api?username=fouadbehtaher&show_icons=true&count_private=true" alt="fouadbehtaher" />
+<img src="https://raw.githubusercontent.com/fouadbehtaher/fouadbehtaher/main/stats/github-stats.svg" alt="Fouad Beh Taher GitHub stats (auto-updated every 6 hours)" />
 <p><a href="http://hits.dwyl.com/fouadbehtaher/fouadbehtaher/fouadbehtaher.svg?style=flat-square"><img src="https://hits.dwyl.com/fouadbehtaher/fouadbehtaher/fouadbehtaher.svg?style=flat-square" alt="HitCount"></a></p>
