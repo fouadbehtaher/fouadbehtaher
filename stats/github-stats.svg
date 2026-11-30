@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="256" viewBox="0 0 495 256" role="img" aria-label="GitHub stats for fouadbehtaher">
+<rect x="0.5" y="0.5" width="494" height="255" rx="4.5" fill="#fffefe" stroke="#e4e2e2"/>
+<text x="25" y="35" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="600" fill="#2f80ed">Fouad Beh Taher's GitHub Stats</text>
+<text x="25" y="70" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="600" fill="#434d58">Total Stars:</text>
+<text x="300" y="70" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700" fill="#434d58">68</text>
+<text x="25" y="98" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="600" fill="#434d58">Public Repositories:</text>
+<text x="300" y="98" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700" fill="#434d58">58</text>
+<text x="25" y="126" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="600" fill="#434d58">Commits (public, all-time):</text>
+<text x="300" y="126" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700" fill="#434d58">1203</text>
+<text x="25" y="154" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="600" fill="#434d58">Pull Requests Opened:</text>
+<text x="300" y="154" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700" fill="#434d58">21</text>
+<text x="25" y="182" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="600" fill="#434d58">Pull Requests Merged:</text>
+<text x="300" y="182" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700" fill="#434d58">3</text>
+<text x="25" y="210" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="600" fill="#434d58">Issues Opened:</text>
+<text x="300" y="210" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700" fill="#434d58">5</text>
+<text x="25" y="244" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10" fill="#8a9099">Live from the GitHub API. Updated 2026-11-30 00:59 UTC</text>
+</svg>
