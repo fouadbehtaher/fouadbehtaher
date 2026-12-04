@@ -1,7 +1,11 @@
 <h2>Hey 👋, I'm <a href="https://d9f0z96nghtsz.cloudfront.net/">Fouad Taher</a></h2>
-<p>I'm currently a CyberSecurity Engineer. I am working on some side projects, learning a couple new dishes,Currently pursuing a Bachelor’s degree in Information Technology and Computing with a focus on Cyber Security at Arab Open University and The Open University. Actively contributing as a member of the Student Council at AOU, showcasing leadership and collaboration.  
-.</p>
+<p>I'm a security researcher working on AI-integrated malware and LLM security, and a penetration tester and bug hunter. I'm completing a BSc in Information Technology and Computing at Arab Open University, in a dual award with The Open University. I also contribute as a member of the Student Council at AOU.</p>
 <p><a href="https://d9f0z96nghtsz.cloudfront.net/"><img src="https://img.shields.io/badge/-d9f0z96nghtsz.cloudfront.net-4E69C8?style=flat-square&amp;labelColor=4E69C8&amp;logo=Firefox" alt="Website Badge"></a> <a href="https://medium.com/@fouadbehtaher"><img src="https://img.shields.io/badge/-@fouadbehtaher-14c767?style=flat-square&amp;labelColor=14c767&amp;logo=Medium" alt="Medium Badge"></a> <a href="https://www.linkedin.com/in/fouadbehtaher/"><img src="https://img.shields.io/badge/-@fouadbehtaher-0077B5?style=flat-square&amp;labelColor=0077B5&amp;logo=LinkedIn" alt="LinkedIn Badge"></a> <a href="#"><img src="https://img.shields.io/badge/-@Fouad%20Taher-1ED760?style=flat-square&amp;labelColor=fff&amp;logo=Spotify" alt="Spotify Badge"></a></p>
+<h2>📄 Research</h2>
+<ul>
+<li><strong><a href="https://doi.org/10.5281/zenodo.24614854">When Malware Asks the Model</a></strong>: a survey of AI-integrated malware, with a VOLTA-AUTODOXER infostealer case study. Zenodo, Nov 2026. DOI 10.5281/zenodo.24614854 · <a href="https://orcid.org/0009-0007-8703-1449">ORCID 0009-0007-8703-1449</a></li>
+<li><strong><a href="https://doi.org/10.5281/zenodo.24744561">EMBER2024 Challenge-Set Gap</a></strong>: how much a static PE malware classifier misses: 90.3% recall on ordinary test-period malware vs 41.6% on the challenge set at 1% FPR. <a href="https://github.com/fouadbehtaher/ember2024-challenge-gap">Code</a> · DOI 10.5281/zenodo.24744561</li>
+</ul>
 <p>🍌 Don't forget to get some Potassium 🍌</p>
 <img align="right" src="https://media1.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" />
 <h2>⚡️ A Few Quick Facts</h2>
