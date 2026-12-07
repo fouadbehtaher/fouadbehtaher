@@ -3,13 +3,24 @@ on:
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
+
+# Read-only by default. The update job below pushes the refreshed SVG, so it
+# asks for contents: write on its own.
 permissions:
-  contents: write
+  contents: read
+
+# A newer run replaces an older one; the card only needs the latest state.
+concurrency:
+  group: stats-card
+  cancel-in-progress: true
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4.4.0
       - name: Generate stats SVG
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
